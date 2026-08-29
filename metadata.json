@@ -1,0 +1,6 @@
+{
+  "name": "Contact Form 7",
+  "description": "Interactive Contact Form 7 editor, form builder, shortcode generator, live form tester, and submissions manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
